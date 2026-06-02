@@ -1,0 +1,5 @@
+### ListUsers with default pagination parameters
+GET http://localhost:5050/api/v1/users HTTP/1.1
+
+### ListUsers with custom pagination parameters
+GET http://localhost:5050/api/v1/users?limit=1&offset=1 HTTP/1.1

@@ -1,0 +1,12 @@
+@baseUrl = http://localhost:5050/api/v1/users
+
+### Get existing user by ID
+GET {{baseUrl}}/910df9c2-929b-4ece-bd9f-c4013143310f HTTP/1.1
+
+### Get non-existing user by ID
+GET {{baseUrl}}/00000000-0000-0000-0000-000000000000 HTTP/1.1
+
+
+### Get user by wrong ID type
+GET {{baseUrl}}/wrong-id-type HTTP/1.1
+
